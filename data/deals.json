@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:50:00+09:00",
+  "updated_at": "2026-12-04T22:30:00+09:00",
   "source": "coupang.com/반품마켓 (웹 크롤러로 판매자 목록 확인)",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -109,21 +109,69 @@
       "id": 6,
       "category": "it",
       "brand": "벨킨",
-      "name": "벨킨 울트라차지 프로 3in1 Qi2 25W 마그네틱 무선 초고속 충전 스탠드 WIZ040krCH · 샌드",
+      "name": "벨킨 울트라차지 프로 3in1 Qi2 25W 마그네틱 초고속 무선 충전 스탠드 WIZ040krCH · 샌드",
       "model": "WIZ040krCH",
-      "spec": "Qi2 25W · 3in1 · 스탠드형",
+      "spec": "Qi2 25W · 3in1 · 스탠드형 · ChillBoost 액티브 쿨링 · 45W 어댑터 동봉",
       "rating": null,
       "reviews": 338,
       "list_price": 199000,
       "new_price": 151510,
       "used_price": 121200,
-      "used_grade": null,
+      "used_grade": "반품-중",
       "used_stock": 3,
+      "used_offers": [
+        { "grade": "반품-중", "price": 121200 },
+        { "grade": "반품-상", "price": 131810 },
+        { "grade": "반품-미개봉", "price": 145440 }
+      ],
       "delivery": "내일(토) 도착",
-      "url": null,
-      "url_note": "검색 결과에 색상별 후보가 2건 있어 상품 ID 확정 전. 파트너스 링크 생성 시 확인할 것.",
-      "partner_url": null,
-      "checked_at": "2026-12-04T14:50:00+09:00"
+      "url": "https://www.coupang.com/vp/products/9041573246?itemId=26528550905&vendorItemId=93502736905",
+      "partner_url": "https://link.coupang.com/a/jc4jm5h8yO",
+      "checked_at": "2026-12-04T22:30:00+09:00"
+    },
+    {
+      "id": 7,
+      "category": "it",
+      "brand": "벨킨",
+      "name": "벨킨 울트라차지 3in1 Qi2 25W 모듈형 초고속 무선 충전 독 WIZ052krWH · 화이트",
+      "model": "WIZ052krWH",
+      "spec": "Qi2 25W · 3in1 모듈형(접이식) · 45W 어댑터 동봉",
+      "rating": null,
+      "reviews": 818,
+      "list_price": 94900,
+      "new_price": 58400,
+      "used_price": 49680,
+      "used_grade": "반품-상",
+      "used_stock": 1,
+      "used_offers": [
+        { "grade": "반품-상", "price": 49680 }
+      ],
+      "delivery": "내일(토) 도착",
+      "url": "https://www.coupang.com/vp/products/9393559430?itemId=27896413953&vendorItemId=94855319356",
+      "partner_url": "https://link.coupang.com/a/jc4kD1TExU",
+      "checked_at": "2026-12-04T22:30:00+09:00"
+    },
+    {
+      "id": 8,
+      "category": "it",
+      "brand": "벨킨",
+      "name": "벨킨 울트라차지 2in1 Qi2 25W 폴더블 마그네틱 무선 초고속 충전기 WIZ039krBK · 블랙",
+      "model": "WIZ039krBK",
+      "spec": "Qi2 25W · 2in1 폴더블 · 141g · 45W 어댑터 동봉",
+      "rating": null,
+      "reviews": 251,
+      "list_price": 92000,
+      "new_price": 62500,
+      "used_price": 55610,
+      "used_grade": "반품-최상",
+      "used_stock": 1,
+      "used_offers": [
+        { "grade": "반품-최상", "price": 55610 }
+      ],
+      "delivery": "내일(토) 도착",
+      "url": "https://www.coupang.com/vp/products/9006517126?itemId=26397496387&vendorItemId=93373745982",
+      "partner_url": "https://link.coupang.com/a/jc4lGRGIuW",
+      "checked_at": "2026-12-04T22:30:00+09:00"
     }
   ]
 }
