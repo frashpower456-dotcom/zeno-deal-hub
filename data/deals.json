@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:05:00+09:00",
+  "updated_at": "2026-12-07T02:35:00+09:00",
   "source": "coupang.com/반품마켓 (웹 크롤러로 판매자 목록 확인 · 9~11번은 파트너스 앱에서 등급 구성 확인)",
   "grade_source": "9~11번 반품 등급은 2026-12-07 02:05 병옥 님 쿠팡 파트너스 앱에서 확인한 구성(등급별 개별 가격은 미확인). 표시 최저가는 최저 등급 가격입니다.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
@@ -27,6 +27,7 @@
       "delivery": "내일(토) 도착",
       "url": "https://www.coupang.com/vp/products/9150828084?itemId=23742803694&vendorItemId=70964612078",
       "partner_url": "https://link.coupang.com/a/jbvKYMiZKC",
+      "image": "images/winter-01-hanil-hl-d205.jpg",
       "checked_at": "2026-12-04T14:50:00+09:00"
     },
     {
@@ -46,6 +47,7 @@
       "delivery": "내일(토) 도착",
       "url": "https://www.coupang.com/vp/products/6804119462?itemId=19233624526&vendorItemId=86350084049",
       "partner_url": "https://link.coupang.com/a/jbvNqN5rdA",
+      "image": "images/winter-02-gompyo-msp-f100gy.jpg",
       "checked_at": "2026-12-04T14:50:00+09:00"
     },
     {
@@ -65,6 +67,7 @@
       "delivery": "내일(토) 도착",
       "url": "https://www.coupang.com/vp/products/9080861108?itemId=26676814164&vendorItemId=73761603658",
       "partner_url": "https://link.coupang.com/a/jbvOHpWCxU",
+      "image": "images/winter-03-ilwol-iw-km59.jpg",
       "checked_at": "2026-12-04T14:50:00+09:00"
     },
     {
@@ -85,6 +88,7 @@
       "url": null,
       "url_note": "검색 결과 카드에서만 확인. 파트너스 링크를 만들기 전에 상품 페이지를 다시 열어 확인할 것.",
       "partner_url": null,
+      "image": "images/life-04-medinis-mvp-6600.jpg",
       "checked_at": "2026-12-04T14:50:00+09:00"
     },
     {
@@ -105,6 +109,7 @@
       "url": null,
       "url_note": "검색 결과 카드에서만 확인. 파트너스 링크를 만들기 전에 상품 페이지를 다시 열어 확인할 것.",
       "partner_url": null,
+      "image": "images/life-05-hanil-hl-f5000.jpg",
       "checked_at": "2026-12-04T14:50:00+09:00"
     },
     {
@@ -129,6 +134,7 @@
       "delivery": "내일(토) 도착",
       "url": "https://www.coupang.com/vp/products/9041573246?itemId=26528550905&vendorItemId=93502736905",
       "partner_url": "https://link.coupang.com/a/jc4jm5h8yO",
+      "image": "images/it-06-belkin-wiz040krch.jpg",
       "checked_at": "2026-12-04T22:30:00+09:00"
     },
     {
@@ -151,6 +157,7 @@
       "delivery": "내일(토) 도착",
       "url": "https://www.coupang.com/vp/products/9393559430?itemId=27896413953&vendorItemId=94855319356",
       "partner_url": "https://link.coupang.com/a/jc4kD1TExU",
+      "image": "images/it-07-belkin-wiz052krwh.jpg",
       "checked_at": "2026-12-04T22:30:00+09:00"
     },
     {
@@ -173,6 +180,7 @@
       "delivery": "내일(토) 도착",
       "url": "https://www.coupang.com/vp/products/9006517126?itemId=26397496387&vendorItemId=93373745982",
       "partner_url": "https://link.coupang.com/a/jc4lGRGIuW",
+      "image": "images/it-08-belkin-wiz039krbk.jpg",
       "checked_at": "2026-12-04T22:30:00+09:00"
     },
     {
