@@ -1,11 +1,13 @@
 {
-  "updated_at": "2026-12-04T22:30:00+09:00",
-  "source": "coupang.com/반품마켓 (웹 크롤러로 판매자 목록 확인)",
+  "updated_at": "2026-12-07T02:05:00+09:00",
+  "source": "coupang.com/반품마켓 (웹 크롤러로 판매자 목록 확인 · 9~11번은 파트너스 앱에서 등급 구성 확인)",
+  "grade_source": "9~11번 반품 등급은 2026-12-07 02:05 병옥 님 쿠팡 파트너스 앱에서 확인한 구성(등급별 개별 가격은 미확인). 표시 최저가는 최저 등급 가격입니다.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
     { "id": "winter", "label": "겨울가전" },
     { "id": "life", "label": "생활·건강" },
-    { "id": "it", "label": "IT·데스크" }
+    { "id": "it", "label": "IT·데스크" },
+    { "id": "kitchen", "label": "주방가전" }
   ],
   "items": [
     {
@@ -172,6 +174,69 @@
       "url": "https://www.coupang.com/vp/products/9006517126?itemId=26397496387&vendorItemId=93373745982",
       "partner_url": "https://link.coupang.com/a/jc4lGRGIuW",
       "checked_at": "2026-12-04T22:30:00+09:00"
+    },
+    {
+      "id": 9,
+      "category": "kitchen",
+      "brand": "네스프레소",
+      "name": "네스프레소 버츄오 팝 캡슐커피머신 GCV2 · 혼합색상",
+      "model": "GCV2",
+      "spec": "1,300W · 0.56L · 예열 30초 · 버츄오 캡슐(에스프레소~머그 230ml)",
+      "rating": null,
+      "reviews": 603,
+      "list_price": 219000,
+      "new_price": 77780,
+      "used_price": 62220,
+      "used_grade": "반품-중",
+      "used_grades": ["반품-중", "반품-상", "반품-최상"],
+      "used_stock": 3,
+      "delivery": "내일(화) 도착 · 무료배송",
+      "url": "https://www.coupang.com/vp/products/7211177877?itemId=18249788771&vendorItemId=88057887446",
+      "partner_url": "https://link.coupang.com/a/jgCellrbrw",
+      "image": "images/kitchen-01-vertuo-pop-gcv2.jpg",
+      "checked_at": "2026-12-07T02:05:00+09:00"
+    },
+    {
+      "id": 10,
+      "category": "kitchen",
+      "brand": "돌체구스토",
+      "name": "돌체구스토 네오 머신 스타벅스 앳홈 세트 9782-A · 화이트",
+      "model": "9782-A",
+      "spec": "1,600W · 네오 캡슐 · 스타벅스 캡슐 2종+머그 2개 포함",
+      "rating": null,
+      "reviews": 2010,
+      "list_price": 199000,
+      "new_price": 136860,
+      "used_price": 106690,
+      "used_grade": "반품-상",
+      "used_grades": ["반품-상", "반품-최상"],
+      "used_stock": 2,
+      "delivery": "내일(화) 도착 · 무료배송",
+      "url": "https://www.coupang.com/vp/products/9316252634?itemId=26441166813&vendorItemId=93416779181",
+      "partner_url": "https://link.coupang.com/a/jgCe8ZxlW8",
+      "image": "images/kitchen-02-dolce-gusto-neo-starbucks-9782a.jpg",
+      "checked_at": "2026-12-07T02:05:00+09:00"
+    },
+    {
+      "id": 11,
+      "category": "kitchen",
+      "brand": "네스프레소",
+      "name": "네스프레소 시티즈 캡슐커피머신 D113 · 화이트",
+      "model": "D113",
+      "spec": "1,150W · 19bar · 1.0L · 예열 25초 · 오리지널 캡슐",
+      "rating": null,
+      "reviews": 2960,
+      "list_price": 299000,
+      "new_price": 227050,
+      "used_price": 176180,
+      "used_grade": "반품-중",
+      "used_grades": ["반품-중", "반품-최상"],
+      "used_stock": 3,
+      "delivery": "내일(화) 도착 · 무료배송",
+      "url": "https://www.coupang.com/vp/products/5237519960?itemId=7390758645&vendorItemId=70013913081",
+      "partner_url": "https://link.coupang.com/a/jgCfU93ZNQ",
+      "image": "images/kitchen-03-nespresso-citiz-d113.jpg",
+      "checked_at": "2026-12-07T02:05:00+09:00"
     }
   ]
 }
