@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T18:22:00+09:00",
-  "source": "coupang.com 상품 페이지·판매자 목록(offerList) 직접 확인 (2026-12-09 18:00~18:22 KST)",
-  "grade_source": "5번·10번은 등급 구성 미확인 — 남은 수량과 최저가만 기록. 나머지는 판매자 목록의 등급별 가격에서 최저 등급/가격을 기록.",
+  "updated_at": "2026-12-10T09:17:00+09:00",
+  "source": "coupang.com 상품 페이지(새 상품 n / 반품 m 최저가 링크) 직접 확인 (2026-12-10 09:05~09:17 KST)",
+  "grade_source": "등급 구성은 상품 페이지에서 확인되지 않음 — 남은 수량과 최저가만 기록. 등급 표기는 마지막으로 확인된 값. 7번은 반품 최저가가 바뀌어 등급 미확인.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
     {
@@ -30,18 +30,18 @@
       "model": "HL-D205(25)",
       "spec": "150W · 세탁 가능 · 과열방지 타이머",
       "rating": 4.5,
-      "reviews": 79348,
-      "list_price": 79500,
+      "reviews": 80057,
+      "list_price": 39680,
       "new_price": 27900,
-      "used_price": 21030,
-      "used_grade": "반품-중",
-      "used_stock": 1,
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "used_price": null,
+      "used_grade": null,
+      "used_stock": 0,
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9150828084?itemId=23742803694&vendorItemId=81984233596",
       "partner_url": "https://link.coupang.com/a/jbvKYMiZKC",
       "image": "images/winter-01-hanil-hl-d205.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "note": "새상품 최저는 보눔코리아 27,900원(모레(금) 도착). 반품-중 21,030원만 쿠팡 로켓."
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "M(100×180) 옵션 반품 0건 → 품절. 상품 페이지 표기 '다른 옵션에 중고 상품이 있습니다! 새 상품 (8) / 중고 (4)'. S(67.5×180) 24,900원·반품 12건 최저 20,030원, L(135×180) 28,900원·반품 11건 최저 21,760원."
     },
     {
       "id": 2,
@@ -57,17 +57,12 @@
       "used_price": 44540,
       "used_grade": "반품-최상",
       "used_stock": 1,
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/6804119462?itemId=19233624526&vendorItemId=86350084049",
       "partner_url": "https://link.coupang.com/a/jbvNqN5rdA",
       "image": "images/winter-02-gompyo-msp-f100gy.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "used_offers": [
-        {
-          "grade": "반품-최상",
-          "price": 44540
-        }
-      ]
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (10) / 반품 (1) 최저 44,540원' — 12/09 대비 변동 없음."
     },
     {
       "id": 3,
@@ -83,29 +78,12 @@
       "used_price": 32060,
       "used_grade": "반품-중",
       "used_stock": 4,
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9080861108?itemId=26676814164&vendorItemId=73761603658",
       "partner_url": "https://link.coupang.com/a/jbvOHpWCxU",
       "image": "images/winter-03-ilwol-iw-km59.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "used_offers": [
-        {
-          "grade": "반품-중",
-          "price": 32060
-        },
-        {
-          "grade": "반품-상",
-          "price": 34860
-        },
-        {
-          "grade": "반품-최상",
-          "price": 36470
-        },
-        {
-          "grade": "반품-미개봉",
-          "price": 38470
-        }
-      ]
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (25) / 반품 (4) 최저 32,060원' — 변동 없음."
     },
     {
       "id": 4,
@@ -118,21 +96,16 @@
       "reviews": 30,
       "list_price": 334000,
       "new_price": 105210,
+      "wow_price": 94680,
       "used_price": 82370,
       "used_grade": "반품-상",
       "used_stock": 1,
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/327984740?itemId=1049146111&vendorItemId=5514177454",
-      "url_note": "검색 결과 카드에서만 확인. 파트너스 링크를 만들기 전에 상품 페이지를 다시 열어 확인할 것.",
       "partner_url": null,
       "image": "images/life-04-medinis-mvp-6600.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "used_offers": [
-        {
-          "grade": "반품-상",
-          "price": 82370
-        }
-      ]
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (1) / 반품 (1) 최저 82,370원'. 와우할인가 94,680원 신규 확인."
     },
     {
       "id": 5,
@@ -145,16 +118,16 @@
       "reviews": 1332,
       "list_price": 258600,
       "new_price": 80160,
+      "wow_price": 74120,
       "used_price": 58100,
       "used_grade": null,
-      "used_stock": 6,
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "used_stock": 5,
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/159056133?itemId=456960748&vendorItemId=4133582494",
-      "url_note": "검색 결과 카드에서만 확인. 파트너스 링크를 만들기 전에 상품 페이지를 다시 열어 확인할 것.",
       "partner_url": null,
       "image": "images/life-05-hanil-hl-f5000.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "note": "반품 등급 구성 미확인. 검색 카드 기준 반품 7건 표기(상품 페이지 6건)."
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (1) / 반품 (5) 최저 58,100원' — 12/09 6건에서 5건으로 감소. 등급 구성 미확인."
     },
     {
       "id": 6,
@@ -164,31 +137,18 @@
       "model": "WIZ040krCH",
       "spec": "Qi2 25W · 3in1 · 스탠드형 · ChillBoost 액티브 쿨링 · 45W 어댑터 동봉",
       "rating": null,
-      "reviews": 338,
+      "reviews": 346,
       "list_price": 199000,
       "new_price": 151510,
       "used_price": 131810,
       "used_grade": "반품-상",
-      "used_stock": 3,
-      "used_offers": [
-        {
-          "grade": "반품-상",
-          "price": 131810
-        },
-        {
-          "grade": "반품-최상",
-          "price": 137870
-        },
-        {
-          "grade": "반품-미개봉",
-          "price": 145440
-        }
-      ],
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "used_stock": 2,
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9041573246?itemId=26528550905&vendorItemId=93502736905",
       "partner_url": "https://link.coupang.com/a/jc4jm5h8yO",
       "image": "images/it-06-belkin-wiz040krch.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00"
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (1) / 반품 (2) 최저 131,810원' — 12/09 3건에서 2건으로 감소."
     },
     {
       "id": 7,
@@ -198,24 +158,18 @@
       "model": "WIZ052krWH",
       "spec": "Qi2 25W · 3in1 모듈형(접이식) · 45W 어댑터 동봉",
       "rating": null,
-      "reviews": 818,
+      "reviews": 847,
       "list_price": 94900,
-      "new_price": 69000,
-      "used_price": 53590,
-      "used_grade": "반품-중",
+      "new_price": 60500,
+      "used_price": 47320,
+      "used_grade": null,
       "used_stock": 1,
-      "used_offers": [
-        {
-          "grade": "반품-중",
-          "price": 53590
-        }
-      ],
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9393559430?itemId=27896413953&vendorItemId=94855319356",
       "partner_url": "https://link.coupang.com/a/jc4kD1TExU",
       "image": "images/it-07-belkin-wiz052krwh.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "note": "새상품 69,000원, 쿠폰 적용 68,000원."
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (1) / 반품 (1) 최저 47,320원'. 새상품 69,000→60,500원, 반품 53,590→47,320원으로 하락. 반품 등급 미확인."
     },
     {
       "id": 8,
@@ -225,19 +179,18 @@
       "model": "WIZ039krBK",
       "spec": "Qi2 25W · 2in1 폴더블 · 141g · 45W 어댑터 동봉",
       "rating": null,
-      "reviews": 251,
+      "reviews": 257,
       "list_price": 92000,
-      "new_price": 68500,
+      "new_price": 63500,
       "used_price": null,
       "used_grade": null,
       "used_stock": 0,
-      "used_offers": [],
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9006517126?itemId=26397496387&vendorItemId=93373745982",
       "partner_url": "https://link.coupang.com/a/jc4lGRGIuW",
       "image": "images/it-08-belkin-wiz039krbk.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "note": "반품 매물 소진(0건). 새상품 쿠팡 68,500원."
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "반품 매물 0건(검색 카드에 반품 표기 없음) → 품절 유지. 새상품 68,500→63,500원 하락."
     },
     {
       "id": 9,
@@ -247,36 +200,18 @@
       "model": "GCV2",
       "spec": "1,300W · 0.56L · 예열 30초 · 버츄오 캡슐(에스프레소~머그 230ml)",
       "rating": null,
-      "reviews": 603,
+      "reviews": 605,
       "list_price": 219000,
       "new_price": 77780,
       "used_price": 62220,
       "used_grade": "반품-중",
-      "used_grades": [
-        "반품-중",
-        "반품-상",
-        "반품-최상"
-      ],
       "used_stock": 3,
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/7211177877?itemId=18249788771&vendorItemId=88057887446",
       "partner_url": "https://link.coupang.com/a/jgCellrbrw",
       "image": "images/kitchen-01-vertuo-pop-gcv2.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "used_offers": [
-        {
-          "grade": "반품-중",
-          "price": 62220
-        },
-        {
-          "grade": "반품-상",
-          "price": 67660
-        },
-        {
-          "grade": "반품-최상",
-          "price": 70770
-        }
-      ]
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (54) / 반품 (3) 최저 62,220원' — 변동 없음."
     },
     {
       "id": 10,
@@ -289,19 +224,16 @@
       "reviews": 2010,
       "list_price": 199000,
       "new_price": 136860,
+      "wow_price": 130010,
       "used_price": 113100,
       "used_grade": null,
-      "used_grades": [
-        "반품-상",
-        "반품-최상"
-      ],
       "used_stock": 3,
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9316252634?itemId=26441166813&vendorItemId=93416779181",
       "partner_url": "https://link.coupang.com/a/jgCe8ZxlW8",
       "image": "images/kitchen-02-dolce-gusto-neo-starbucks-9782a.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "note": "반품 등급 구성 미확인. 새상품 136,860원(와우 130,010원, 5천원 쿠폰)."
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (5) / 반품 (3) 최저 113,100원' — 변동 없음. 등급 구성 미확인."
     },
     {
       "id": 11,
@@ -311,31 +243,18 @@
       "model": "D113",
       "spec": "1,150W · 19bar · 1.0L · 예열 25초 · 오리지널 캡슐",
       "rating": null,
-      "reviews": 2960,
+      "reviews": 2966,
       "list_price": 299000,
       "new_price": 248000,
       "used_price": 192090,
       "used_grade": "반품-상",
-      "used_grades": [
-        "반품-중",
-        "반품-최상"
-      ],
       "used_stock": 2,
-      "delivery": "내일(목) 12/10 도착 · 무료배송",
+      "delivery": "내일(금) 12/11 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/5237519960?itemId=7390758645&vendorItemId=70013913081",
       "partner_url": "https://link.coupang.com/a/jgCfU93ZNQ",
       "image": "images/kitchen-03-nespresso-citiz-d113.jpg",
-      "checked_at": "2026-12-09T18:22:00+09:00",
-      "used_offers": [
-        {
-          "grade": "반품-상",
-          "price": 192090
-        },
-        {
-          "grade": "반품-최상",
-          "price": 225680
-        }
-      ]
+      "checked_at": "2026-12-10T09:17:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (41) / 반품 (2) 최저 192,090원' — 변동 없음."
     }
   ]
 }
