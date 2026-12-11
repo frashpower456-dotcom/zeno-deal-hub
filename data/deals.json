@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T09:17:00+09:00",
-  "source": "coupang.com 상품 페이지(새 상품 n / 반품 m 최저가 링크) 직접 확인 (2026-12-10 09:05~09:17 KST)",
-  "grade_source": "등급 구성은 상품 페이지에서 확인되지 않음 — 남은 수량과 최저가만 기록. 등급 표기는 마지막으로 확인된 값. 7번은 반품 최저가가 바뀌어 등급 미확인.",
+  "updated_at": "2026-12-11T15:30:00+09:00",
+  "source": "coupang.com 상품 페이지(새 상품 n / 반품 m 최저가 링크) 직접 확인 (1~6번 2026-12-11 09:23~10:53, 7~12번 13:56~15:16 KST)",
+  "grade_source": "반품 등급 구성은 상품 페이지에서 확인되지 않음 — 남은 수량만 기록. 페이지의 '새 상품(n)/반품(m) 최저 X원'은 쿠폰 적용 새상품가일 수 있어 반품 최저가가 따로 확인된 경우에만 used_price에 기록.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
     {
@@ -159,18 +159,18 @@
       "model": "WIZ052krWH",
       "spec": "Qi2 25W · 3in1 모듈형(접이식) · 45W 어댑터 동봉",
       "rating": null,
-      "reviews": 847,
+      "reviews": 857,
       "list_price": 94900,
-      "new_price": 60500,
-      "used_price": 47320,
+      "new_price": 34400,
+      "used_price": null,
       "used_grade": null,
       "used_stock": 1,
-      "delivery": "내일(금) 12/11 도착 · 무료배송",
+      "delivery": "내일(토) 12/12 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9393559430?itemId=27896413953&vendorItemId=94855319356",
       "partner_url": "https://link.coupang.com/a/jc4kD1TExU",
       "image": "images/it-07-belkin-wiz052krwh.jpg",
-      "checked_at": "2026-12-10T09:17:00+09:00",
-      "note": "상품 페이지 표기 '새 상품 (1) / 반품 (1) 최저 47,320원'. 새상품 69,000→60,500원, 반품 53,590→47,320원으로 하락. 반품 등급 미확인."
+      "checked_at": "2026-12-11T13:56:00+09:00",
+      "note": "일반할인가 34,400원(63%), 와우 가입 쿠폰가 17,900원(81%). 반품 1건 있으나 가격 미확인(페이지 최저 표기는 쿠폰가와 동일)."
     },
     {
       "id": 8,
@@ -182,16 +182,16 @@
       "rating": null,
       "reviews": 257,
       "list_price": 92000,
-      "new_price": 63500,
+      "new_price": 44500,
       "used_price": null,
       "used_grade": null,
       "used_stock": 0,
-      "delivery": "내일(금) 12/11 도착 · 무료배송",
+      "delivery": "내일(토) 12/12 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9006517126?itemId=26397496387&vendorItemId=93373745982",
       "partner_url": "https://link.coupang.com/a/jc4lGRGIuW",
       "image": "images/it-08-belkin-wiz039krbk.jpg",
-      "checked_at": "2026-12-10T09:17:00+09:00",
-      "note": "반품 매물 0건(검색 카드에 반품 표기 없음) → 품절 유지. 새상품 68,500→63,500원 하락."
+      "checked_at": "2026-12-11T14:05:00+09:00",
+      "note": "일반할인가 44,500원(51%), 와우 가입 쿠폰가 26,050원(71%). 반품 링크 없음 → 반품 0건 유지."
     },
     {
       "id": 9,
@@ -201,18 +201,18 @@
       "model": "GCV2",
       "spec": "1,300W · 0.56L · 예열 30초 · 버츄오 캡슐(에스프레소~머그 230ml)",
       "rating": null,
-      "reviews": 605,
+      "reviews": 606,
       "list_price": 219000,
-      "new_price": 77780,
-      "used_price": 62220,
-      "used_grade": "반품-중",
+      "new_price": 63000,
+      "used_price": null,
+      "used_grade": null,
       "used_stock": 3,
-      "delivery": "내일(금) 12/11 도착 · 무료배송",
+      "delivery": "내일(토) 12/12 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/7211177877?itemId=18249788771&vendorItemId=88057887446",
       "partner_url": "https://link.coupang.com/a/jgCellrbrw",
       "image": "images/kitchen-01-vertuo-pop-gcv2.jpg",
-      "checked_at": "2026-12-10T09:17:00+09:00",
-      "note": "상품 페이지 표기 '새 상품 (54) / 반품 (3) 최저 62,220원' — 변동 없음."
+      "checked_at": "2026-12-11T14:15:00+09:00",
+      "note": "일반할인가 63,000원(71%), 와우 가입 쿠폰가 44,000원(79%). 반품 3건 가격 미확인."
     },
     {
       "id": 10,
@@ -222,19 +222,19 @@
       "model": "9782-A",
       "spec": "1,600W · 네오 캡슐 · 스타벅스 캡슐 2종+머그 2개 포함",
       "rating": null,
-      "reviews": 2010,
+      "reviews": 2014,
       "list_price": 199000,
-      "new_price": 136860,
+      "new_price": 118860,
       "wow_price": 130010,
-      "used_price": 113100,
+      "used_price": null,
       "used_grade": null,
       "used_stock": 3,
-      "delivery": "내일(금) 12/11 도착 · 무료배송",
+      "delivery": "내일(토) 12/12 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9316252634?itemId=26441166813&vendorItemId=93416779181",
       "partner_url": "https://link.coupang.com/a/jgCe8ZxlW8",
       "image": "images/kitchen-02-dolce-gusto-neo-starbucks-9782a.jpg",
-      "checked_at": "2026-12-10T09:17:00+09:00",
-      "note": "상품 페이지 표기 '새 상품 (5) / 반품 (3) 최저 113,100원' — 변동 없음. 등급 구성 미확인."
+      "checked_at": "2026-12-11T14:33:00+09:00",
+      "note": "일반할인가 118,860원(40%), 와우 가입 쿠폰가 93,010원(53%). 반품 3건 가격 미확인."
     },
     {
       "id": 11,
@@ -244,18 +244,18 @@
       "model": "D113",
       "spec": "1,150W · 19bar · 1.0L · 예열 25초 · 오리지널 캡슐",
       "rating": null,
-      "reviews": 2966,
+      "reviews": 2967,
       "list_price": 299000,
-      "new_price": 248000,
+      "new_price": 230000,
       "used_price": 192090,
       "used_grade": "반품-상",
       "used_stock": 2,
-      "delivery": "내일(금) 12/11 도착 · 무료배송",
+      "delivery": "내일(토) 12/12 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/5237519960?itemId=7390758645&vendorItemId=70013913081",
       "partner_url": "https://link.coupang.com/a/jgCfU93ZNQ",
       "image": "images/kitchen-03-nespresso-citiz-d113.jpg",
-      "checked_at": "2026-12-10T09:17:00+09:00",
-      "note": "상품 페이지 표기 '새 상품 (41) / 반품 (2) 최저 192,090원' — 변동 없음."
+      "checked_at": "2026-12-11T14:52:00+09:00",
+      "note": "일반할인가 230,000원(23%), 와우 가입 쿠폰가 211,000원(29%). 반품 2건 최저 192,090원으로 변동 없음(쿠폰가보다 낮아 실제 반품 최저가 확인됨)."
     }
   ]
 }
