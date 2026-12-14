@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T11:35:00+09:00",
-  "source": "coupang.com 상품 페이지(새 상품 n / 반품 m 최저가 링크) 직접 확인 (2026-12-13 09:07~11:29 KST, 14개 전 품목)",
+  "updated_at": "2026-12-14T13:10:00+09:00",
+  "source": "coupang.com 상품 페이지(새 상품 n / 반품 m 최저가 링크) 직접 확인 (2026-12-14 09:07~12:11 KST). 11번·14번은 쿠팡 상품페이지 접속 제한으로 12/13 값 유지.",
   "grade_source": "반품 등급 구성은 상품 페이지에서 확인되지 않음 — 남은 수량만 기록. 페이지의 '새 상품(n)/반품(m) 최저 X원'은 쿠폰 적용 새상품가일 수 있어 반품 최저가가 따로 확인된 경우에만 used_price에 기록.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -40,8 +40,8 @@
       "url": "https://www.coupang.com/vp/products/9150828084?itemId=23742803694&vendorItemId=81984233596",
       "partner_url": "https://link.coupang.com/a/jbvKYMiZKC",
       "image": "images/winter-01-hanil-hl-d205.jpg",
-      "checked_at": "2026-12-13T09:07:00+09:00",
-      "note": "M(100×180) 옵션 반품 0건 → 품절 유지. 상품 페이지 표기 '다른 옵션에 중고 상품이 있습니다! 새 상품 (7) / 중고 (1)' (12/12 새 9 / 중고 3에서 감소). 일반할인가 75% 9,900원, 와우 가입 쿠폰 적용 시 0원 표기. 배송은 판매자(보눔코리아) 배송으로 12/15 도착 예정."
+      "checked_at": "2026-12-14T09:07:00+09:00",
+      "note": "M(100×180) 옵션 반품 0건 → 품절 유지. 상품 페이지 표기 '다른 옵션에 중고 상품이 있습니다! 새 상품 (7) / 중고 (1)' (12/13과 동일). 일반할인가 75% 9,900원, 와우 가입 쿠폰 적용 시 0원 표기. 배송은 판매자(보눔코리아) 배송으로 12/15 도착 예정."
     },
     {
       "id": 2,
@@ -56,13 +56,14 @@
       "new_price": 38900,
       "used_price": null,
       "used_grade": null,
-      "used_stock": 0,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "used_stock": 1,
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/6804119462?itemId=19233624526&vendorItemId=86350084049",
       "partner_url": "https://link.coupang.com/a/jbvNqN5rdA",
       "image": "images/winter-02-gompyo-msp-f100gy.jpg",
-      "checked_at": "2026-12-12T13:42:00+09:00",
-      "note": "선택 옵션(슈퍼싱글 진그레이) 반품 0건 → 반품 품절. 상품 페이지 표기 '다른 옵션에 반품 상품이 있어요! 새 상품 (11) / 반품 (2)' (12/12 선택 옵션 반품 1건에서 소진, 다른 옵션 2건은 남음). 일반할인가 38,900원(65%), 와우 가입 쿠폰가 19,900원(82%) 유지."
+      "checked_at": "2026-12-14T09:13:00+09:00",
+      "note": "선택 옵션(슈퍼싱글 진그레이)에 반품 1건 재입고(12/13 반품 0건 → 1건). 상품 페이지 표기 '새 상품 (10) / 반품 (1) 최저 19,900원' — 최저 표기는 와우 가입 쿠폰을 적용한 새상품가라 반품가는 미확인. 일반할인가 38,900원(65%), 와우 가입 쿠폰가 19,900원(82%). 반품 등급 미확인.",
+      "wow_price": 19900
     },
     {
       "id": 3,
@@ -77,13 +78,13 @@
       "new_price": 22480,
       "used_price": 3480,
       "used_grade": "반품-중",
-      "used_stock": 5,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "used_stock": 4,
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9080861108?itemId=26676814164&vendorItemId=73761603658",
       "partner_url": "https://link.coupang.com/a/jbvOHpWCxU",
       "image": "images/winter-03-ilwol-iw-km59.jpg",
-      "checked_at": "2026-12-12T13:43:00+09:00",
-      "note": "변동 없음. 상품 페이지 표기 '새 상품 (25) / 반품 (5) 최저 3,480원'. 일반할인가 22,480원(77%), 와우 가입 쿠폰가 3,480원(96%). 반품 등급 미확인."
+      "checked_at": "2026-12-14T09:24:00+09:00",
+      "note": "상품 페이지 표기 '새 상품 (25) / 반품 (4) 최저 3,480원' (12/13 반품 5건에서 1건 감소). 일반할인가 22,480원(77%), 와우 가입 쿠폰가 3,480원(96%). 반품 등급 미확인."
     },
     {
       "id": 4,
@@ -100,12 +101,12 @@
       "used_price": 57680,
       "used_grade": "반품-상",
       "used_stock": 1,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/327984740?itemId=1049146111&vendorItemId=5514177454",
       "partner_url": null,
       "image": "images/life-04-medinis-mvp-6600.jpg",
-      "checked_at": "2026-12-12T13:44:00+09:00",
-      "note": "변동 없음. 상품 페이지 표기 '새 상품 (1) / 반품 (1) 최저 57,680원'. 일반할인가 87,210원(73%), 와우 가입 쿠폰가 57,680원."
+      "checked_at": "2026-12-14T09:50:00+09:00",
+      "note": "변동 없음. 상품 페이지 표기 '새 상품 (1) / 반품 (1) 최저 57,680원'. 일반할인가 87,210원(73%), 와우 가입 쿠폰가 57,680원(82%)."
     },
     {
       "id": 5,
@@ -122,12 +123,12 @@
       "used_price": 43160,
       "used_grade": null,
       "used_stock": 5,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/159056133?itemId=456960748&vendorItemId=4133582494",
       "partner_url": null,
       "image": "images/life-05-hanil-hl-f5000.jpg",
-      "checked_at": "2026-12-12T13:45:00+09:00",
-      "note": "상품 페이지 표기 '새 상품 (1) / 반품 (5) 최저 43,160원' (12/12 반품 6건에서 1건 감소). 일반할인가 62,160원(75%), 와우 가입 쿠폰가 43,160원(83%). 반품 등급 미확인."
+      "checked_at": "2026-12-14T09:56:00+09:00",
+      "note": "변동 없음. 상품 페이지 표기 '새 상품 (1) / 반품 (5) 최저 43,160원'. 일반할인가 62,160원(75%), 와우 가입 쿠폰가 43,160원(83%). 반품 등급 미확인."
     },
     {
       "id": 6,
@@ -141,14 +142,14 @@
       "list_price": 199000,
       "new_price": 131000,
       "used_price": null,
-      "used_grade": "반품-상",
+      "used_grade": null,
       "used_stock": 0,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9041573246?itemId=26528550905&vendorItemId=93502736905",
       "partner_url": "https://link.coupang.com/a/jc4jm5h8yO",
       "image": "images/it-06-belkin-wiz040krch.jpg",
-      "checked_at": "2026-12-12T13:46:00+09:00",
-      "note": "반품 0건 — 12/12 '다른 옵션에 반품 1건' 표기가 오늘 사라져 전 옵션 반품 소진. 일반할인가 131,000원(34%), 와우 가입 쿠폰가 112,000원(43%) 유지.",
+      "checked_at": "2026-12-14T10:07:00+09:00",
+      "note": "반품 0건 유지(상품 페이지에 새 상품/반품 링크 없음). 일반할인가 131,000원(34%), 와우 가입 쿠폰가 112,000원(43%).",
       "wow_price": 112000
     },
     {
@@ -165,12 +166,12 @@
       "used_price": null,
       "used_grade": null,
       "used_stock": 0,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9393559430?itemId=27896413953&vendorItemId=94855319356",
       "partner_url": "https://link.coupang.com/a/jc4kD1TExU",
       "image": "images/it-07-belkin-wiz052krwh.jpg",
-      "checked_at": "2026-12-12T13:47:00+09:00",
-      "note": "반품 소진(12/12 반품 1건 → 0건, 페이지에 새 상품/반품 링크 없음). 일반할인가 38,000→37,500원(60%), 와우 가입 쿠폰가 25,000원(73%) 유지. 판매 중(장바구니·바로구매 가능).",
+      "checked_at": "2026-12-14T10:19:00+09:00",
+      "note": "반품 소진 유지(상품 페이지에 새 상품/반품 링크 없음). 판매 중(장바구니·바로구매 가능). 일반할인가 37,500원(60%), 와우 가입 쿠폰가 25,000원(73%).",
       "wow_price": 25000
     },
     {
@@ -187,12 +188,12 @@
       "used_price": null,
       "used_grade": null,
       "used_stock": 0,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9006517126?itemId=26397496387&vendorItemId=93373745982",
       "partner_url": "https://link.coupang.com/a/jc4lGRGIuW",
       "image": "images/it-08-belkin-wiz039krbk.jpg",
-      "checked_at": "2026-12-12T13:48:00+09:00",
-      "note": "일반할인가 41,000→40,500원(55%), 와우 가입 쿠폰가 26,050원(71%) 유지. 상품 페이지 표기 '다른 옵션에 반품 상품이 있어요! 새 상품 (2) / 반품 (1)' — 선택 옵션(블랙) 반품은 0건으로 12/12와 동일.",
+      "checked_at": "2026-12-14T10:33:00+09:00",
+      "note": "전 옵션 반품 소진(12/13 '다른 옵션 반품 1건' → 오늘 새 상품/반품 링크 없음). 일반할인가 40,500원(55%), 와우 가입 쿠폰가 26,050원(71%).",
       "wow_price": 26050
     },
     {
@@ -208,13 +209,13 @@
       "new_price": 63000,
       "used_price": null,
       "used_grade": null,
-      "used_stock": 2,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "used_stock": 0,
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/7211177877?itemId=18249788771&vendorItemId=88057887446",
       "partner_url": "https://link.coupang.com/a/jgCellrbrw",
       "image": "images/kitchen-01-vertuo-pop-gcv2.jpg",
-      "checked_at": "2026-12-12T13:49:00+09:00",
-      "note": "일반할인가 60,800→63,000원(71%)로 상승, 와우 가입 쿠폰가 44,000원(79%) 유지. 상품 페이지 표기 '새 상품 (55) / 반품 (2) 최저 44,000원' (12/12 반품 4건에서 2건 감소). 반품 등급 미확인.",
+      "checked_at": "2026-12-14T10:49:00+09:00",
+      "note": "반품 소진(12/13 반품 2건 → 0건, 상품 페이지에 새 상품/반품 링크 없음). 일반할인가 63,000원(71%), 와우 가입 쿠폰가 44,000원(79%).",
       "wow_price": 44000
     },
     {
@@ -228,16 +229,16 @@
       "reviews": 2017,
       "list_price": 199000,
       "new_price": 118860,
-      "wow_price": 93010,
+      "wow_price": 86170,
       "used_price": null,
       "used_grade": null,
-      "used_stock": 3,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "used_stock": 2,
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/9316252634?itemId=26441166813&vendorItemId=93416779181",
       "partner_url": "https://link.coupang.com/a/jgCe8ZxlW8",
       "image": "images/kitchen-02-dolce-gusto-neo-starbucks-9782a.jpg",
-      "checked_at": "2026-12-12T13:40:00+09:00",
-      "note": "변동 없음. 상품 페이지 표기 '새 상품 (5) / 반품 (3) 최저 93,010원'. 일반할인가 118,860원(40%), 와우 가입 쿠폰가 93,010원(53%). 반품 등급 미확인."
+      "checked_at": "2026-12-14T11:02:00+09:00",
+      "note": "반품 3→2건. 상품 페이지 표기 '새 상품 (5) / 반품 (2) 최저 86,170원'. 일반할인가 118,860원(40%) 유지, 와우 가입 쿠폰가 93,010→86,170원(53%→56%). 반품 등급 미확인."
     },
     {
       "id": 11,
@@ -253,12 +254,12 @@
       "used_price": 192090,
       "used_grade": "반품-상",
       "used_stock": 2,
-      "delivery": "화이트 일시품절(재입고 알림신청) · 반품 2건",
+      "delivery": "화이트 일시품절(재입고 알림신청) · 반품 2건 · 12/13 확인값",
       "url": "https://www.coupang.com/vp/products/5237519960?itemId=7390758645&vendorItemId=70013913081",
       "partner_url": "https://link.coupang.com/a/jgCfU93ZNQ",
       "image": "images/kitchen-03-nespresso-citiz-d113.jpg",
-      "checked_at": "2026-12-12T13:41:00+09:00",
-      "note": "화이트·체리레드 옵션 일시품절(재입고 알림신청) 유지, 블랙은 판매 중. 일반할인가 236,900원, 와우 가입 쿠폰가 217,900원. 상품 페이지 표기 '새 상품 (40) / 반품 (2) 최저 192,090원' — 반품 2건 최저 192,090원 변동 없음.",
+      "checked_at": "2026-12-13T13:41:00+09:00",
+      "note": "화이트·체리레드 옵션 일시품절(재입고 알림신청) 유지, 블랙은 판매 중. 일반할인가 236,900원, 와우 가입 쿠폰가 217,900원. 상품 페이지 표기 '새 상품 (40) / 반품 (2) 최저 192,090원' — 반품 2건 최저 192,090원 변동 없음. 12/14에는 쿠팡 상품페이지 접속이 계속 차단돼 재확인하지 못했습니다(값은 12/13 실측).",
       "wow_price": 217900
     },
     {
@@ -276,12 +277,12 @@
       "used_price": null,
       "used_grade": null,
       "used_stock": 3,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/5562885266?itemId=8830028095&vendorItemId=76116838178",
       "partner_url": "https://link.coupang.com/a/jm4F6GBpzo",
       "image": "images/kitchen-04-cuckoo-caf-g0610tb.jpg",
-      "checked_at": "2026-12-12T12:56:00+09:00",
-      "note": "상품 페이지 표기 '새 상품 (81) / 반품 (3) 최저 47,860원' (12/12 반품 2건에서 1건 증가). 일반할인가 60,160원(29%), 와우 가입 쿠폰가 47,860원(43%). 반품 등급 미확인."
+      "checked_at": "2026-12-14T11:37:00+09:00",
+      "note": "변동 없음. 상품 페이지 표기 '새 상품 (81) / 반품 (3) 최저 47,860원'. 일반할인가 60,160원(29%), 와우 가입 쿠폰가 47,860원(43%). 반품 등급 미확인."
     },
     {
       "id": 13,
@@ -297,13 +298,13 @@
       "wow_price": 42920,
       "used_price": null,
       "used_grade": null,
-      "used_stock": 3,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "used_stock": 2,
+      "delivery": "내일(화) 12/15 도착 · 무료배송",
       "url": "https://www.coupang.com/vp/products/6067113090?itemId=11183760307&vendorItemId=78461635657",
       "partner_url": "https://link.coupang.com/a/jm4GOxexbw",
       "image": "images/kitchen-05-kitchenart-kaf-880nk.jpg",
-      "checked_at": "2026-12-12T13:17:00+09:00",
-      "note": "가격·재고 변동 없음. 상품 페이지 표기 '새 상품 (5) / 반품 (3) 최저 42,920원'. 일반할인가 61,920원(30%), 와우 가입 쿠폰가 42,920원(51%)."
+      "checked_at": "2026-12-14T12:11:00+09:00",
+      "note": "반품 3→2건. 상품 페이지 표기 '새 상품 (5) / 반품 (2) 최저 42,920원'. 일반할인가 61,920원(30%), 와우 가입 쿠폰가 42,920원(51%) 유지."
     },
     {
       "id": 14,
@@ -320,12 +321,12 @@
       "used_price": null,
       "used_grade": null,
       "used_stock": 0,
-      "delivery": "내일(월) 12/14 도착 · 무료배송",
+      "delivery": "12/13 확인값 · 무료배송(도착일 미확인)",
       "url": "https://www.coupang.com/vp/products/8391701019?itemId=24257760121&vendorItemId=91274508610",
       "partner_url": "https://link.coupang.com/a/jm4HEz4vQW",
       "image": "images/kitchen-06-cuckoo-cafo-c1810edg.jpg",
-      "checked_at": "2026-12-12T13:34:00+09:00",
-      "note": "반품 소진(12/12 반품 1건 → 0건, 페이지에 새 상품/반품 링크 없음). 정가 179,550원 유지, 일반할인가 153,000→149,200원(16%)로 하락, 와우 가입 쿠폰가 142,550원(20%) 유지."
+      "checked_at": "2026-12-13T13:34:00+09:00",
+      "note": "반품 소진(12/12 반품 1건 → 0건, 페이지에 새 상품/반품 링크 없음). 정가 179,550원 유지, 일반할인가 153,000→149,200원(16%)로 하락, 와우 가입 쿠폰가 142,550원(20%) 유지. 12/14에는 쿠팡 상품페이지 접속이 계속 차단돼 재확인하지 못했습니다(값은 12/13 실측)."
     }
   ]
 }
