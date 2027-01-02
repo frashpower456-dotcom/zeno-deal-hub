@@ -9,10 +9,6 @@
       "label": "겨울가전"
     },
     {
-      "id": "life",
-      "label": "생활·건강"
-    },
-    {
       "id": "it",
       "label": "IT·데스크"
     },
@@ -85,50 +81,6 @@
       "image": "images/winter-03-ilwol-iw-km59.jpg",
       "checked_at": "2026-12-14T09:24:00+09:00",
       "note": "상품 페이지 표기 '새 상품 (25) / 반품 (4) 최저 3,480원' (12/13 반품 5건에서 1건 감소). 일반할인가 22,480원(77%), 와우 가입 쿠폰가 3,480원(96%). 반품 등급 미확인."
-    },
-    {
-      "id": 4,
-      "category": "life",
-      "brand": "메디니스",
-      "name": "메디니스 씨아추 발케어 MVP-6600 발·다리 마사지기",
-      "model": "MVP-6600",
-      "spec": "로켓배송",
-      "rating": null,
-      "reviews": 30,
-      "list_price": 334000,
-      "new_price": 87210,
-      "wow_price": 57680,
-      "used_price": 57680,
-      "used_grade": "반품-상",
-      "used_stock": 1,
-      "delivery": "내일(화) 12/15 도착 · 무료배송",
-      "url": "https://www.coupang.com/vp/products/327984740?itemId=1049146111&vendorItemId=5514177454",
-      "partner_url": null,
-      "image": "images/life-04-medinis-mvp-6600.jpg",
-      "checked_at": "2026-12-14T09:50:00+09:00",
-      "note": "변동 없음. 상품 페이지 표기 '새 상품 (1) / 반품 (1) 최저 57,680원'. 일반할인가 87,210원(73%), 와우 가입 쿠폰가 57,680원(82%)."
-    },
-    {
-      "id": 5,
-      "category": "life",
-      "brand": "한일의료기",
-      "name": "한일의료기 보눔 온열 발마사지기 HL-F5000 · 화이트",
-      "model": "HL-F5000",
-      "spec": "온열 발마사지",
-      "rating": null,
-      "reviews": 1349,
-      "list_price": 258600,
-      "new_price": 62160,
-      "wow_price": 43160,
-      "used_price": 43160,
-      "used_grade": null,
-      "used_stock": 5,
-      "delivery": "내일(화) 12/15 도착 · 무료배송",
-      "url": "https://www.coupang.com/vp/products/159056133?itemId=456960748&vendorItemId=4133582494",
-      "partner_url": null,
-      "image": "images/life-05-hanil-hl-f5000.jpg",
-      "checked_at": "2026-12-14T09:56:00+09:00",
-      "note": "변동 없음. 상품 페이지 표기 '새 상품 (1) / 반품 (5) 최저 43,160원'. 일반할인가 62,160원(75%), 와우 가입 쿠폰가 43,160원(83%). 반품 등급 미확인."
     },
     {
       "id": 6,
